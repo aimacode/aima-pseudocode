@@ -21,6 +21,7 @@ The files listed below give the same algorithms, but in markdown format: the 4th
 | 3.13 | 3.9 | [UNIFORM-COST-SEARCH](md/Uniform-Cost-Search.md) |
 | 3.16 | 3.12 | [DEPTH-LIMITED-SEARCH](md/Depth-Limited-Search.md) |
 | 3.24 | 3.22 | [RECURSIVE-BEST-FIRST-SEARCH](md/Recursive-Best-First-Search.md) |
+| x | §3.5.5 | [SMA\*](md/SMA-Star.md) (described in the text, not a figure) |
 | 4.2 | 4.2 | [HILL-CLIMBING](md/Hill-Climbing.md) |
 | 4.5 | 4.4 | [SIMULATED-ANNEALING](md/Simulated-Annealing.md) |
 | 4.8 | 4.7 | [GENETIC-ALGORITHM](md/Genetic-Algorithm.md) |
