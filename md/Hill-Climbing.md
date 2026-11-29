@@ -3,10 +3,10 @@
 ## AIMA4e
 
 __function__ HILL-CLIMBING(_problem_) __returns__ a state that is a local maximum  
-&emsp;_current_ &larr; _problem_.INITIAL\-STATE  
-&emsp;__loop do__  
-&emsp;&emsp;&emsp;_neighbor_ &larr; a highest\-valued successor of _current_  
-&emsp;&emsp;&emsp;_if_ VALUE(_neighbour_) &le; VALUE(_current_) __then return__ _current_  
+&emsp;_current_ &larr; _problem_.INITIAL  
+&emsp;__while__ _true_ __do__  
+&emsp;&emsp;&emsp;_neighbor_ &larr; a highest-valued successor state of _current_  
+&emsp;&emsp;&emsp;__if__ VALUE(_neighbor_) &le; VALUE(_current_) __then return__ _current_  
 &emsp;&emsp;&emsp;_current_ &larr; _neighbor_  
 
 ---

@@ -19,3 +19,27 @@ __function__ Passive-ADP-Agent(_percept_) __returns__ and action
 
 ---
 __Figure ??__ A passive reinforcement learning agent based on adaptive dynamic programming. The Policy-Evaluation function solves the fixed-policy Bellman equations, as described on page ??.
+
+---
+
+## AIMA4e
+__function__ PASSIVE-ADP-LEARNER(_percept_) __returns__ an action  
+&emsp;__inputs__: _percept_, a percept indicating the current state _s&prime;_ and reward signal _r_  
+&emsp;__persistent__: _&pi;_, a fixed policy  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;_mdp_, an MDP with model _P_, rewards _R_, actions _A_, discount _&gamma;_  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;_U_, a table of utilities for states, initially empty  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;_N_<sub>_s&prime;_&vert;_s_,_a_</sub>, a table of outcome count vectors indexed by state and action, initially zero  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;_s_, _a_, the previous state and action, initially null  
+
+&emsp;__if__ _s&prime;_ is new __then__ _U_\[_s&prime;_\] &larr; 0  
+&emsp;__if__ _s_ is not null __then__  
+&emsp;&emsp;&emsp;increment _N_<sub>_s&prime;_&vert;_s_,_a_</sub>\[_s_, _a_\]\[_s&prime;_\]  
+&emsp;&emsp;&emsp;_R_\[_s_, _a_, _s&prime;_\] &larr; _r_  
+&emsp;&emsp;&emsp;add _a_ to _A_\[_s_\]  
+&emsp;&emsp;&emsp;__P__(&middot; &vert; _s_, _a_) &larr; NORMALIZE(_N_<sub>_s&prime;_&vert;_s_,_a_</sub>\[_s_, _a_\])  
+&emsp;&emsp;&emsp;_U_ &larr; POLICYEVALUATION(_&pi;_, _U_, _mdp_)  
+&emsp;&emsp;&emsp;_s_, _a_ &larr; _s&prime;_, _&pi;_\[_s&prime;_\]  
+&emsp;&emsp;&emsp;return _a_  
+
+---
+__Figure 22.2__ A passive reinforcement learning agent based on adaptive dynamic programming. The agent chooses a value for _&gamma;_ and then incrementally computes the _P_ and _R_ values of the MDP. The POLICY-EVALUATION function solves the fixed-policy Bellman equations, as described on page __??__.

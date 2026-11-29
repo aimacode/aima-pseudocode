@@ -1,27 +1,27 @@
 # UNIFORM-COST-SEARCH
 
-## AIMA4e  
+## AIMA4e
 
-__function__ UNIFORM-COST-SEARCH(_problem_) __returns__ a solution, or failure  
-&emsp;__if__ problem's initial state is a goal __then return__ empty path to initial state  
-&emsp;_frontier_ &larr; a priority queue ordered by pathCost, with a node for the initial state  
-&emsp;_reached_ &larr; a table of {_state_: the best path that reached _state_}; initially empty  
-&emsp;_solution_ &larr; failure  
-&emsp;__while__  _frontier_ is not empty __and__ top(_frontier_) is cheaper than _solution_ __do__  
-&emsp;&emsp;&emsp;_parent_ &larr; pop(_frontier_)  
-&emsp;&emsp;&emsp;__for__ _child_ __in__ successors(_parent_) __do__   
-&emsp;&emsp;&emsp;&emsp;&emsp;_s_ &larr; _child_.state  
-&emsp;&emsp;&emsp;&emsp;&emsp;__if__ _s_ is not in _reached_  __or__ _child_ is a cheaper path than _reached_[_s_] __then__  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;_reached_[_s_] &larr; _child_  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;add _child_ to the _frontier_  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;__if__ _child_ is a goal and is cheaper than _solution_ __then__  
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;_solution_  =  _child_  
-&emsp;__return__ _solution_
+__function__ BREADTH-FIRST-SEARCH(_problem_) __returns__ a solution node or _failure_  
+&emsp;_node_ &larr; NODE(_problem_.INITIAL)  
+&emsp;__if__ _problem_.IS-GOAL(_node_.STATE) __then return__ _node_  
+&emsp;_frontier_ &larr; a FIFO queue, with _node_ as an element  
+&emsp;_reached_ &larr; \{_problem_.INITIAL\}  
+&emsp;__while not__ IS-EMPTY(_frontier_) __do__  
+&emsp;&emsp;&emsp;_node_ &larr; POP(_frontier_)  
+&emsp;&emsp;&emsp;__for each__ _child_ __in__ EXPAND(_problem_, _node_) __do__  
+&emsp;&emsp;&emsp;&emsp;&emsp;_s_ &larr; _child_.STATE  
+&emsp;&emsp;&emsp;&emsp;&emsp;__if__ _problem_.IS-GOAL(_s_) __then return__ _child_  
+&emsp;&emsp;&emsp;&emsp;&emsp;__if__ _s_ is not in _reached_ __then__  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;add _s_ to _reached_  
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;add _child_ to _frontier_  
+&emsp;__return__ _failure_  
+
+__function__ UNIFORM-COST-SEARCH(_problem_) __returns__ a solution node, or _failure_  
+&emsp;__return__ BEST-FIRST-SEARCH(_problem_, PATH-COST)  
 
 ---
-__Figure 3.11__ Uniform-cost search on a graph. Finds optimal paths for problems with vary-
-ing step costs.
-
+__Figure 3.9__ Breadth-first search and uniform-cost search algorithms.
 
 ## AIMA3e
 __function__ UNIFORM-COST-SEARCH(_problem_) __returns__ a solution, or failure  
