@@ -1,5 +1,6 @@
-# Pseudocode
-Pseudocode descriptions of the algorithms from [Russell](http://www.cs.berkeley.edu/~russell/) and [Norvig's](http://www.norvig.com/) [Artificial Intelligence - A Modern Approach](http://aima.cs.berkeley.edu/).
+# `aima-pseudocode`
+
+Pseudocode of the algorithms in the book *[Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu)*.
 
 The algorithms as they appear in the book are available in pdf format:
 - [**algorithms.pdf**](https://github.com/aimacode/pseudocode/blob/master/algorithms.pdf)
@@ -92,3 +93,7 @@ The files listed below give the same algorithms, but in markdown format: the 4th
 | 23.5 | 23.8| [SENTENCE-TREE](md/Sentence-Tree.md) |
 | 25.9 | 26.6 | [MONTE-CARLO-LOCALIZATION](md/Monte-Carlo-Localization.md) |
 | 29.1 | x | [POWERS-OF-2](md/Powers-Of-2.md) |
+
+## Other aimacode projects
+
+[`aima-python`](https://github.com/aimacode/aima-python) · [`aima-java`](https://github.com/aimacode/aima-java) · [`aima-csharp`](https://github.com/aimacode/aima-csharp) · [`aima-scala`](https://github.com/aimacode/aima-scala) · [`aima-julia`](https://github.com/aimacode/aima-julia) · [`aima-lisp`](https://github.com/aimacode/aima-lisp) · [`aima-javascript`](https://github.com/aimacode/aima-javascript) · [`aima-exercises`](https://github.com/aimacode/aima-exercises) · [`aima-data`](https://github.com/aimacode/aima-data) · [`aima-glossary`](https://github.com/aimacode/aima-glossary)
