@@ -1,4 +1,4 @@
-# `aima-pseudocode`
+# aima-pseudocode [![license](https://img.shields.io/github/license/aimacode/aima-pseudocode)](LICENSE.md)
 
 Pseudocode of the algorithms in the book *[Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu)*.
 
