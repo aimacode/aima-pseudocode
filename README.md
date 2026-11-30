@@ -3,9 +3,9 @@
 Pseudocode of the algorithms in the book *[Artificial Intelligence: A Modern Approach](https://aima.cs.berkeley.edu)*.
 
 The algorithms as they appear in the book are available in pdf format:
-- [**algorithms.pdf**](https://github.com/aimacode/pseudocode/blob/master/algorithms.pdf)
+- [**algorithms.pdf**](algorithms.pdf)
 
-The files listed below give the same algorithms, but in markdown format: the 4th edition versions follow the figures of the printed book, and the [3rd edition](https://github.com/aimacode/pseudocode/blob/master/aima3e-algorithms.pdf) versions are kept below them. (_Note:_ when editing pseudocode in a `md/*.md` file, put **two spaces at the end of a line**; this keeps the line separate from the following line.)
+The files listed below give the same algorithms, but in markdown format: the 4th edition versions follow the figures of the printed book, and the [3rd edition](aima3e-algorithms.pdf) versions are kept below them. (_Note:_ when editing pseudocode in a `md/*.md` file, put **two spaces at the end of a line**; this keeps the line separate from the following line.)
 
 
 The Code column links each algorithm to its implementation in the aimacode projects: [py](https://github.com/aimacode/aima-python), [java](https://github.com/aimacode/aima-java), [c#](https://github.com/aimacode/aima-csharp), [scala](https://github.com/aimacode/aima-scala), [julia](https://github.com/aimacode/aima-julia), [lisp](https://github.com/aimacode/aima-lisp) and [js](https://github.com/aimacode/aima-javascript).
