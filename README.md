@@ -98,7 +98,7 @@ The Code column links each algorithm to its implementation in the aimacode proje
 
 ## Authors
 
-In order of the lines they wrote in the current files: Donato Meoli, Ciaran O'Reilly, Anurag Rai, SnShine, Samagra, Ashish Rana, utsavoza, Krishna Wadhwani; see also [all the contributors](https://github.com/aimacode/aima-pseudocode/graphs/contributors).
+In order of the lines they wrote in the current files: Donato Meoli, Ciaran O'Reilly, Anurag Rai, SnShine, Samagra Sharma, Ashish Rana, utsavoza, Krishna Wadhwani; see also [all the contributors](https://github.com/aimacode/aima-pseudocode/graphs/contributors).
 
 ## Other aimacode projects
 
