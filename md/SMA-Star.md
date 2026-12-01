@@ -2,7 +2,7 @@
 
 ## AIMA4e
 
-This algorithm is not a figure of the book: section 3.5.5 describes SMA\* in words and refers to the online code repository for the complete algorithm. The implementation is `sma_star_search` in [aima-python](https://github.com/aimacode/aima-python/blob/master/aima/search.py).
+The book gives no figure for this algorithm: section 3.5.5 describes SMA\* in words and leaves the complete algorithm to the online code repository, where it is `sma_star_search` of [aima-python](https://github.com/aimacode/aima-python/blob/master/aima/search.py).
 
 __function__ SMA\*(_problem_, _memory_) __returns__ a solution node or _failure_  
 &emsp;_root_ &larr; NODE(_problem_.INITIAL)  
@@ -38,4 +38,4 @@ __function__ BACKUP(_n_)
 &emsp;&emsp;&emsp;_n_ &larr; _n_.PARENT  
 
 ---
-__Section 3.5.5__ SMA\* proceeds like A\* until the search tree holds _memory_ nodes; then it drops the worst leaf and backs its _f_-value up to the parent, which regenerates the forgotten subtree only when every other path looks worse. It expands the newest best leaf and deletes the oldest worst leaf, so the two never coincide. It returns the best solution reachable within the memory.
+__Section 3.5.5__ SMA\* proceeds like A\* until the search tree holds _memory_ nodes; then it drops the worst leaf and backs its _f_-value up to the parent, which regenerates the forgotten subtree only when all the other paths look worse. Since it expands the newest best leaf and deletes the oldest worst leaf, the two never coincide, and it returns the best solution reachable within the memory.
