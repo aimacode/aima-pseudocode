@@ -96,9 +96,13 @@ The Code column links each algorithm to its implementation in the aimacode proje
 | 25.9 | 26.6 | [MONTE-CARLO-LOCALIZATION](md/Monte-Carlo-Localization.md) | [py](https://github.com/aimacode/aima-python/blob/master/aima/probability.py#L1294) · [java](https://github.com/aimacode/aima-java/blob/master/aima-core/src/main/java/aima/core/robotics/MonteCarloLocalization.java#L60) · [c#](https://github.com/aimacode/aima-csharp/blob/master/aima/robotics/MonteCarloLocalization.cs#L63) · [scala](https://github.com/aimacode/aima-scala/blob/master/core/src/main/scala/aima/core/robotics/MonteCarloLocalization.scala#L47) · [julia](https://github.com/aimacode/aima-julia/blob/master/probability.jl#L1172) · [lisp](https://github.com/aimacode/aima-lisp/blob/master/robotics/algorithms/mcl.lisp#L40) · [js](https://github.com/aimacode/aima-javascript/blob/master/aima/robotics.js#L43) |
 | 29.1 | — | [POWERS-OF-2](md/Powers-Of-2.md) | [py](https://github.com/aimacode/aima-python/blob/master/aima/utils.py#L868) · [java](https://github.com/aimacode/aima-java/blob/master/aima-core/src/main/java/aima/core/util/PowersOf2.java#L14) · [c#](https://github.com/aimacode/aima-csharp/blob/master/aima/util/PowersOfTwo.cs#L22) · [scala](https://github.com/aimacode/aima-scala/blob/master/core/src/main/scala/aima/core/util/PowersOf2.scala#L17) · [julia](https://github.com/aimacode/aima-julia/blob/master/utils.jl#L863) · [lisp](https://github.com/aimacode/aima-lisp/blob/master/utilities/generators.lisp#L9) · [js](https://github.com/aimacode/aima-javascript/blob/master/aima/robotics.js#L65) |
 
+## Contributing
+
+A fix to the pseudocode of an algorithm goes in its file of `md/` (with the two spaces at the end of each line, as noted above), and a new implementation in the Code column of the table; fork the repository and open a pull request, one change per pull request.
+
 ## Authors
 
-In order of the lines they wrote in the current files: [Donato Meoli](https://github.com/dmeoli), [Ciaran O'Reilly](https://github.com/ctjoreilly), [Anurag Rai](https://github.com/anurag-rai), [SnShine](https://github.com/SnShine), [Samagra Sharma](https://github.com/samagra14), [Ashish Rana](https://github.com/ashishrana160796), [utsavoza](https://github.com/utsavoza), [Krishna Wadhwani](https://github.com/krishnaw14); see also [all the contributors](https://github.com/aimacode/aima-pseudocode/graphs/contributors).
+In order of the lines they wrote in the current files: [Donato Meoli](https://github.com/dmeoli), [Ciaran O'Reilly](https://github.com/ctjoreilly), [Anurag Rai](https://github.com/anurag-rai), [Surya Teja Cheedella](https://github.com/SnShine), [Samagra Sharma](https://github.com/samagra14), [Ashish Rana](https://github.com/ashishrana160796), [Utsav Oza](https://github.com/utsavoza), [Krishna Wadhwani](https://github.com/krishnaw14); see also [all the contributors](https://github.com/aimacode/aima-pseudocode/graphs/contributors).
 
 ## Other aimacode projects
 
